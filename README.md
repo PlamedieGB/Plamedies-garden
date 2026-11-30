@@ -3,11 +3,34 @@
 ## Check-out 30.11.'26
 
 - **Wat zijn HTML landmark role elements?**
-<main> <footer>
+  Dat zijn elementen zoals header, main, footer enz. Ze geven structuur aan de website
 
 - **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+  zijn kopjes van H1 tot H6 maar je gaat vaak niet verder dan H3. Je slaat geen niveaus over
 
 - **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
+  Ik accepteer nu altijd de optionele cookies of weiger ze. Na de opdracht ben ik meer bewust hoe veel data ze van jou gebruiken. Dus ik blijf ze weigeren
+
+## Practicum Formulieren
+
+Ik heb geleerd hoe ik met HTML en CSS een formulier kan maken en interactief kan maken met :valid, :focus en :hover.
+
+Ik heb de practica eerst in CodePen gemaakt en daarna de geleerde technieken toegepast op mijn eigen website. Ik liep er vooral tegenaan om het formulier goed bij mijn scrapbookstijl te laten passen.
+
+Ik heb dit opgelost met twee fieldset-elementen en een achtergrondafbeelding van gescheurd papier.
+
+Wat ik nog wil doen: Het formulier verder responsive maken en testen.
+![practica_formulieren](readme-images/afbeelding_practica.png)
+
+## Omgaan met data
+
+Ik heb geleerd hoe belangrijk het is dat cookiepop-ups duidelijk uitleggen welke gegevens worden verzameld, waarvoor ze worden gebruikt en met wie ze worden gedeeld.
+
+Ik liep er vooral tegenaan om te beoordelen of een website eerlijk en duidelijk is over het gebruik van cookies. Sommige websites gebruiken onduidelijke uitleg of maken de accepteerknop opvallender dan de andere opties.
+
+Conclusie: Ik ben bewuster geworden van hoe websites met mijn gegevens omgaan. Ik heb geleerd dat bezoekers een duidelijke uitleg en een eerlijke keuze moeten krijgen voordat ze cookies accepteren.
+
+![opdracht_data](readme-images/data_opdracht.png)
 
 ## proces website - sprint 1
 

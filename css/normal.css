@@ -55,6 +55,8 @@ html {
   --bg-valid: oklch(0.8665 0.0303 178.23);
   --highlight-valid: oklch(0.7004 0.0975 115.36);
   --highlight-invalid: oklch(0.3607 0.1256 27.58);
+
+  --legend-h2: light-dark(black, black);
 }
 
 /**************************
@@ -79,12 +81,9 @@ body {
   background-color: var(--background);
 
   background-image: url("../images/my_journal_bg.png");
-  background-size: 80% 60%;
+  background-size: 80% 47%;
   background-repeat: no-repeat;
-  background-position: center 1em;
-
-  min-height: 100vh;
-  margin: 0;
+  background-position: center 0.5em;
 }
 
 /**************************
@@ -167,7 +166,7 @@ article:hover,
 article:first-child:hover,
 article:nth-of-type(4n):hover {
   transform: scale(1.1);
-  transition: 0.2s, 0.2;
+  transition: transform 0.2s ease;
 }
 
 ul {
@@ -205,11 +204,16 @@ a:visited {
 **************************/
 
 form {
-  display: flex;
+  display: grid;
   max-width: 30em;
-  justify-content: left;
-  gap: 0.5em;
-  flex-wrap: wrap;
+  margin: auto;
+  gap: 1em;
+  padding: 8em 3em;
+
+  background-image: url("../images/form_1.png");
+  background-size: 110% 130%;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 label {
@@ -239,9 +243,7 @@ textarea {
 fieldset {
   border: none;
   padding: 1em;
-  background: var(--blauw);
   margin-block-end: 1em;
-  border: 2px solid var(--groen);
 }
 
 legend {
@@ -251,6 +253,7 @@ legend {
   padding: 0.5em 1em 0;
   font-family: "Andale Mono";
   font-weight: bold;
+  color: var(--legend-h2);
 }
 
 input:focus,
@@ -263,7 +266,7 @@ button:focus {
 input:hover,
 textarea:hover,
 button:hover {
-  outline: 0.2em solid oklch(0.9859 0.0145 102.45);
+  outline: 0.2em solid var(--groen);
   outline-offset: 0.2em;
 }
 
