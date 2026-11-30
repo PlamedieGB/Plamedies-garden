@@ -65,6 +65,47 @@
         <p>Maak je hoofd leegschrijf je gedachtes op</p>
       </article>
     </main>
-    <!-- <footer></footer> -->
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="50c69e14-5a32-4101-8ab4-f8fbd7bed2c8"
+        />
+        <fieldset>
+          <legend>Jouw berichtje</legend>
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+
+          <label>
+            E-mail
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Your message
+            <textarea name="message" required></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Even checken</legend>
+
+          <label>
+            <input type="checkbox" required />
+            Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook
+            maar wil voor welke prijs dan ook, voor altijd.
+          </label>
+          <label>
+            <input type="checkbox" checked />
+            Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+          </label>
+
+          <button type="submit">send</button>
+        </fieldset>
+      </form>
+    </footer>
   </body>
 </html>

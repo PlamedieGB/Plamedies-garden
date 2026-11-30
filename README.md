@@ -1,5 +1,14 @@
 # Learning log van Plamedie
 
+## Check-out 30.11.'26
+
+- **Wat zijn HTML landmark role elements?**
+<main> <footer>
+
+- **Wat zijn heading elementen en hoe horen deze 'genest' te worden?**
+
+- **Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.**
+
 ## proces website - sprint 1
 
 ![sprint1_proces1](readme-images/sprint1_proces1.png)

@@ -50,6 +50,11 @@ html {
   --bruin: oklch(0.2239 0.0607 39.16);
   --zwart: black;
   --wit: white;
+
+  --bg-invalid: oklch(0.8336 0.0559 23.87);
+  --bg-valid: oklch(0.8665 0.0303 178.23);
+  --highlight-valid: oklch(0.7004 0.0975 115.36);
+  --highlight-invalid: oklch(0.3607 0.1256 27.58);
 }
 
 /**************************
@@ -74,12 +79,12 @@ body {
   background-color: var(--background);
 
   background-image: url("../images/my_journal_bg.png");
-  background-size: 85% 120%;
+  background-size: 80% 60%;
   background-repeat: no-repeat;
-  background-position: center;
-  background-position-y: 2em;
+  background-position: center 1em;
 
-  overflow-y: auto;
+  min-height: 100vh;
+  margin: 0;
 }
 
 /**************************
@@ -94,6 +99,12 @@ header {
 **************************/
 
 footer {
+  position: relative;
+  clear: both;
+  width: 100%;
+  margin-top: 2em;
+  padding: 2em;
+  text-align: left;
 }
 
 /**************************
@@ -102,13 +113,13 @@ footer {
 
 main {
   max-width: 36em;
-  max-height: 600px;
 
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15em, 2fr));
   margin: auto;
   gap: 6em;
   row-gap: 2em;
+  margin-bottom: 5em;
 }
 
 h1 {
@@ -178,6 +189,10 @@ a:visited {
   color: var(--blauw);
 }
 
+/**************************
+* MARK: light/dark mode
+**************************/
+
 #light-mode-lamp {
   position: absolute;
   top: 20px;
@@ -185,6 +200,86 @@ a:visited {
   width: 10%;
 }
 
+/**************************
+* MARK: Formulier
+**************************/
+
+form {
+  display: flex;
+  max-width: 30em;
+  justify-content: left;
+  gap: 0.5em;
+  flex-wrap: wrap;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--blauw);
+}
+
+input,
+textarea {
+  font-family: "Avenir";
+  font-weight: 400;
+  font-style: normal;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--blauw);
+  margin-block-end: 1em;
+  border: 2px solid var(--groen);
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-family: "Andale Mono";
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid oklch(0.8336 0.0559 23.87);
+  outline-offset: 0.1em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid oklch(0.9859 0.0145 102.45);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
 /**************************
 * MARK: Section ...
 **************************/
