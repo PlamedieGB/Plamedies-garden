@@ -23,6 +23,8 @@ Wat ik nog wil doen: Het formulier verder responsive maken en testen.
 
 https://github.com/PlamedieGB/Plamedies-garden/blob/1af796f4dcbae180f643238ceda6fb9b9bf4d99d/index.html#L69-L112
 
+https://github.com/PlamedieGB/Plamedies-garden/blob/3eb7f73a5d99898edbbedf5c78ab65a4e7902301/css/normal.css#L206-L285
+
 ![practica_formulieren](readme-images/formulier_practica.png)
 
 ## Omgaan met data
