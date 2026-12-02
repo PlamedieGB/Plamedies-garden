@@ -20,6 +20,9 @@ Ik heb de practica eerst in CodePen gemaakt en daarna de geleerde technieken toe
 Ik heb dit opgelost met twee fieldset-elementen en een achtergrondafbeelding van gescheurd papier.
 
 Wat ik nog wil doen: Het formulier verder responsive maken en testen.
+
+https://github.com/PlamedieGB/Plamedies-garden/blob/1af796f4dcbae180f643238ceda6fb9b9bf4d99d/index.html#L69-L112
+
 ![practica_formulieren](readme-images/formulier_practica.png)
 
 ## Omgaan met data
