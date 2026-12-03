@@ -132,7 +132,6 @@ header {
 **************************/
 nav {
   grid-area: nav;
-  align-items: center;
 }
 /**************************
 * MARK: Footer
@@ -163,6 +162,7 @@ main {
   margin: auto;
   gap: 3em 1em;
   padding: 2em;
+  justify-self: center;
 
   background-image: url("../images/my_journal_bg.png");
   background-size: 100% auto;
@@ -172,9 +172,10 @@ main {
   grid-area: main;
 
   @media (width < 30em) {
-    width: 95%;
-    background-size: auto 100%;
-    background-position: right;
+    grid-template-columns: 12em, 1fr;
+    gap: 2em;
+    background-size: auto 130%;
+    background-position: 84% -5em;
     background-repeat: no-repeat;
   }
 }
@@ -182,7 +183,7 @@ main {
 h1 {
   text-align: center;
   font-family: "Priestacy";
-  font-size: 4em;
+  font-size: 4rem;
   color: var(--color-h1);
   line-height: 1;
 }
@@ -191,7 +192,7 @@ h2 {
   font-family: "Andale Mono";
   text-align: left;
   font-weight: 800;
-  font-size: 1.2em;
+  font-size: 1.2rem;
   line-height: 1;
   color: var(--zwart);
 }
@@ -199,7 +200,7 @@ h2 {
 p {
   font-family: "Avenir";
   font-weight: 400;
-  font-size: 1em;
+  font-size: 1rem;
   color: var(--zwart);
 }
 
@@ -210,6 +211,10 @@ article {
   background-color: var(--wit);
   margin: auto;
   box-shadow: 10px 10px 5px hsla(0, 0%, 24%, 0.2);
+
+  @media (width < 30em) {
+    width: 90%;
+  }
 }
 
 article:first-child {
@@ -218,6 +223,9 @@ article:first-child {
 
 article:nth-of-type(4n) {
   transform: rotate(-15deg);
+  @media (width < 30em) {
+    transform: rotate(-10deg);
+  }
 }
 
 article:hover,
