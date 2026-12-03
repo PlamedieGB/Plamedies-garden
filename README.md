@@ -26,6 +26,15 @@ Wat ik nog wil doen: Mijn website testen met alleen het toetsenbord en controler
 
 ## Dark Pattern Herontwerp
 
+Ik heb ontdekt dat de opvallende knop '50% korting' gebruikers probeert te verleiden om erop te klikken. Ook stimuleert 'Meer weergeven' gebruikers om langer op Canva te blijven.
+
+Canva verzamelt daarnaast gegevens over het gebruik van het platform.
+
+Mijn herontwerp: Ik zou de kortingsknop minder opvallend maken en duidelijkere informatie geven over de voorwaarden en het gebruik van persoonsgegevens.
+
+![wireflow_canva](readme-images/wireflow_canva.png)
+![wireframe_canva](readme-images/wireframe_canva.png)
+
 ## wireflows
 
 ## Check-out 30.11.'26
