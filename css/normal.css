@@ -80,11 +80,6 @@ body {
   font-family: "Comic Relief", system-ui;
   background-color: var(--background);
 
-  background-image: url("../images/my_journal_bg.png");
-  background-size: 80% 47%;
-  background-repeat: no-repeat;
-  background-position: center 0.5em;
-
   /* responive maken */
   min-height: 100dvh;
   margin: 0;
@@ -99,6 +94,17 @@ body {
     "nav"
     "main"
     "footer";
+
+  @media (width > 30em) {
+    grid-template-columns: 1fr;
+    grid-template-rows: max-content max-content 1fr max-content;
+
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "footer";
+  }
 }
 
 /**************************
@@ -114,6 +120,7 @@ header {
 **************************/
 nav {
   grid-area: nav;
+  align-items: center;
 }
 
 /**************************
@@ -136,14 +143,20 @@ footer {
 **************************/
 
 main {
-  max-width: 36em;
+  width: 95%;
+  max-width: 90em;
 
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15em, 2fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
   margin: auto;
-  gap: 6em;
-  row-gap: 2em;
-  margin-bottom: 5em;
+  gap: 3em 1em;
+  padding: 2em;
+
+  background-image: url("../images/my_journal_bg.png");
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-position: center;
 
   grid-area: main;
 }
@@ -151,7 +164,7 @@ main {
 h1 {
   text-align: center;
   font-family: "Priestacy";
-  font-size: 3em;
+  font-size: 4em;
   color: var(--color-h1);
   line-height: 1;
 }
@@ -173,8 +186,8 @@ p {
 }
 
 article {
-  width: 80%;
-  height: 95%;
+  width: 40%;
+  height: auto;
   padding: 0.5em;
   background-color: var(--wit);
   margin: auto;
@@ -200,7 +213,7 @@ ul {
   font-family: "Andale Mono";
   font-weight: 800;
   color: var(--zwart);
-  justify-self: left;
+  justify-self: center;
 }
 
 a:link {
