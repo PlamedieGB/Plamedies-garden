@@ -205,15 +205,22 @@ p {
 }
 
 article {
-  width: 40%;
+  width: 100%;
+  max-width: 16em;
   height: auto;
+  margin: auto;
   padding: 0.5em;
   background-color: var(--wit);
-  margin: auto;
+
   box-shadow: 10px 10px 5px hsla(0, 0%, 24%, 0.2);
 
   @media (width < 30em) {
     width: 90%;
+  }
+
+  @media (width < 40em) {
+    width: 85%;
+    max-width: 16em;
   }
 }
 
@@ -263,6 +270,12 @@ a:visited {
   top: 20px;
   right: 20px;
   width: 10%;
+  @media (width < 30em) {
+    position: absolute;
+    top: 2px;
+    right: 5px;
+    width: 15%;
+  }
 }
 
 /**************************
