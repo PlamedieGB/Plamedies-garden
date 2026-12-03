@@ -84,6 +84,21 @@ body {
   background-size: 80% 47%;
   background-repeat: no-repeat;
   background-position: center 0.5em;
+
+  /* responive maken */
+  min-height: 100dvh;
+  margin: 0;
+
+  display: grid;
+  gap: 1em;
+
+  grid-template-rows: max-content 1fr max-content max-content;
+
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
 }
 
 /**************************
@@ -91,6 +106,14 @@ body {
 **************************/
 
 header {
+  grid-area: header;
+}
+
+/**************************
+* MARK: navigatie
+**************************/
+nav {
+  grid-area: nav;
 }
 
 /**************************
@@ -104,6 +127,8 @@ footer {
   margin-top: 2em;
   padding: 2em;
   text-align: left;
+
+  grid-area: footer;
 }
 
 /**************************
@@ -119,6 +144,8 @@ main {
   gap: 6em;
   row-gap: 2em;
   margin-bottom: 5em;
+
+  grid-area: main;
 }
 
 h1 {
