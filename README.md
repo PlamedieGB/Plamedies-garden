@@ -1,5 +1,33 @@
 # Learning log van Plamedie
 
+## Practicum Responsive grid + Grid-areas
+
+## Checkout 02.12.'26
+
+- **Wat is een wireflow en wat heb je er aan?**
+  Een wireflow laat stap voor stap zien hoe een gebruiker door een website navigeert en wat er gebeurt wanneer iemand op iets klikt. Zo kun je de interactie vooraf bedenken en testen.
+
+- **Wat zijn dark UX patterns? Geef drie voorbeelden...**
+  Dark ux patterns zijn misleidende ontwerptechnieken die worden gebruikt bij websites en apps
+
+1. **Visual or wording tricks:**  Gebruikers misleiden met verwarrende tekst of knoppen
+2. **Nagging**: Blijvend vragen nadat iemand iets heeft geweigerd
+3. **Emotionally manipulative designs**: Gebruikers schuldgevoel geven om iets te accepteren
+
+## Toetsenbord en screenreader
+
+Ik heb geleerd hoe ik een website kan gebruiken zonder muis en hoe een screenreader websites voorleest. Het was in het begin even wennen om alleen mijn toetsenbord te gebruiken. Ik gebruikte vooral Tab, de pijltjestoetsen en Enter om door de website van NS te navigeren.
+
+Ik liep er vooral tegenaan dat navigeren zonder muis langzamer en minder vanzelfsprekend is. Met een screenreader was het ook even wennen om informatie op een andere manier te herkennen.
+
+Ik wil dit toepassen op mijn Digital Garden door ervoor te zorgen dat alle links, knoppen en formulieronderdelen met het toetsenbord te bereiken zijn.
+
+Wat ik nog wil doen: Mijn website testen met alleen het toetsenbord en controleren of de focus duidelijk zichtbaar is.
+
+## Dark Pattern Herontwerp
+
+## wireflows
+
 ## Check-out 30.11.'26
 
 - **Wat zijn HTML landmark role elements?**
