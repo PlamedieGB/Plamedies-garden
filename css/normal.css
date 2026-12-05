@@ -187,6 +187,7 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
   @media (width < 30em) {
+    grid-template-columns: 12em, 1fr;
     width: 70%;
     gap: 3em 5em;
     margin-top: 1rem;
