@@ -10,6 +10,8 @@
 
 ## Compliance / Valide HTML
 
+![testen_html](readme-images/testen_html.png)
+
 ## Practicum Responsive grid + Grid-areas
 
 ## Checkout 02.12.'26
