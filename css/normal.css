@@ -216,6 +216,7 @@ p {
   font-weight: 400;
   font-size: 1rem;
   color: var(--zwart);
+  max-width: 20em;
 }
 
 article {
@@ -395,16 +396,23 @@ fieldset:valid {
 /**************************
 * MARK: Art journal
 **************************/
-section {
+.information {
   display: grid;
   gap: 1em;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 
-  grid-template-rows: max-content max-content 1fr max-content;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+button {
+  background-color: var(--groen);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
 
-  grid-template-areas:
-    "header"
-    "nav"
-    "main"
-    "footer";
+section {
 }
