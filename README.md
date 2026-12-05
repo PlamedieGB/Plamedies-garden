@@ -1,5 +1,15 @@
 # Learning log van Plamedie
 
+## Check-out 04.12.'26
+
+- **Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?**
+- **Welke dingen vielen je op?**
+- **Welke feedback heb je ontvangen tijdens het gesprek met je docenten?**
+
+## voortgang
+
+## Compliance / Valide HTML
+
 ## Practicum Responsive grid + Grid-areas
 
 ## Checkout 02.12.'26
