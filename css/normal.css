@@ -391,6 +391,20 @@ textarea:valid:focus {
 fieldset:valid {
   background: var(--bg-valid);
 }
+
 /**************************
-* MARK: Section ...
+* MARK: Art journal
 **************************/
+section {
+  display: grid;
+  gap: 1em;
+
+  grid-template-rows: max-content max-content 1fr max-content;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
+}
