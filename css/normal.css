@@ -160,9 +160,9 @@ main {
   background-image: url("../images/my_journal_bg1.png");
   background-size: 110% 140%;
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center -13rem;
   height: 110%;
-
+  justify-self: center;
   grid-area: main;
 
   /* @media (min-width: 660px) {
