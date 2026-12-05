@@ -157,10 +157,10 @@ main {
 
   margin: 0 auto;
 
-  background-image: url("../images/my_journal_bg.png");
-  background-size: 100% 120%;
+  background-image: url("../images/my_journal_bg1.png");
+  background-size: 110% 140%;
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center -13em;
   height: 110%;
 
   grid-area: main;
@@ -169,8 +169,8 @@ main {
   } */
 
   @media (aspect-ratio < 1/1) {
-    background-size: auto 130%;
-    background-position: 84% -5em;
+    background-size: auto 125%;
+    background-position: 75% -7em;
     background-repeat: no-repeat;
     padding: 5rem 0;
   }
@@ -187,7 +187,10 @@ main {
 
   @media (width < 30em) {
     grid-template-columns: 12em, 1fr;
-    gap: 2em;
+    width: 70%;
+    gap: 3em 5em;
+    margin-top: 1rem;
+    margin-left: -4rem;
   }
 }
 
@@ -216,7 +219,7 @@ p {
 }
 
 article {
-  width: 25vw;
+  width: 20vw;
   max-width: 16em;
   height: auto;
   margin: auto;
@@ -226,18 +229,28 @@ article {
 
   box-shadow: 10px 10px 5px hsla(0, 0%, 24%, 0.2);
 
-  /* @media (width < 30em) {
-    width: 90%;
+  @media (width < 30em) {
+    width: 30vw;
   }
-
+  /*
   @media (width < 40em) {
     width: 85%;
     max-width: 16em;
   } */
 }
+article p {
+  font-family: "Avenir";
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--zwart);
+
+  @media (width <30em) {
+    display: none;
+  }
+}
 
 article:first-child {
-  transform: rotate(10deg);
+  transform: rotate(5deg);
 }
 
 article:nth-of-type(4n) {
