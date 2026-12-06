@@ -1,18 +1,39 @@
 # Learning log van Plamedie
 
+## Practicum Position + Dialogs
+
 ## Check-out 04.12.'26
 
 - **Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?**
+  HTML validatie is het controleren of je html-code goed is geschreven. Dit is belangrijk zodat je website goed werk in verschillende browsers, toegankelijk is en makkelijk te onderhoeden is. Vandaag heb ik mijn html gecontroleerd en gekeken welke fouten ik moest verbeteren
+
 - **Welke dingen vielen je op?**
+  Ik had gelukkig niet veel errors maar wat opviel dat het vooral dezelfde fouten waren en ook alleen in de form dus dat kon ik makkelijk oplossen
+
 - **Welke feedback heb je ontvangen tijdens het gesprek met je docenten?**
+  Ze vonden mijn website er goed uitzien tot nu toe, Ik moet alleen nog werken dat het goed responsive word. Ook goed mijn learning log bijhouden en de naviagatie op de detailpagina duidelijk naast elkaar en dat later in het project in een hamburger menu
 
 ## voortgang
 
+![proces_web](readme-images/proces_voortgang.png)
+https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L171-L178
+https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L249-L252
+
+![proces_2_scherm](readme-images/proces_2_scherm.png)
+https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L249-L252
+
 ## Compliance / Valide HTML
 
+Tijdens het controleren van mijn HTML met de Nu Html Checker heb ik geleerd waarom het belangrijk is om mijn HTML goed op te bouwen. Ik kreeg twee fouten: ik mocht geen h2 en p binnen een label>plaatsen en ik moest bij mijn afbeeldingen een alt toevoegen. Hierdoor begrijp ik beter welke HTML-elementen ik op de juiste manier moet gebruiken. Na het aanpassen kreeg ik geen fouten of waarschuwingen meer.
 ![testen_html](readme-images/testen_html.png)
 
 ## Practicum Responsive grid + Grid-areas
+
+Tijdens deze oefeningen heb ik geleerd hoe ik CSS Grid kan gebruiken om mijn website in verschillende vakken en kolommen in te delen. In het begin vond ik het lastig om de juiste indeling te maken en de grid-areas goed te plaatsen. Door te oefenen met grid-template-columns en grid-template-areas begreep ik steeds beter hoe het werkt. Ik heb dit toegepast door de onderdelen en afbeeldingen op verschillende plekken te zetten en de grootte van de vakken aan te passen. Ik wil nog verder oefenen met CSS Grid en vooral met het responsive maken ervan.
+
+Ik begrijp nu beter hoe ik CSS Grid kan gebruiken om mijn website overzichtelijk in te delen en heb meer controle over de positie van verschillende elementen.
+
+![grid-areas_practicum](readme-images/grid-area_practium.png)
 
 ## Checkout 02.12.'26
 
