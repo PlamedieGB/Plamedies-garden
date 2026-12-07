@@ -295,11 +295,28 @@ a:visited {
 * MARK: light/dark mode
 **************************/
 
+html:has(#darkmode:checked) {
+  color-scheme: dark;
+}
+
+#darkmode {
+  opacity: 0;
+}
+
+#darkmode + img {
+  content: url(../images/light-bulb_on.png);
+}
+
+#darkmode:checked + img {
+  content: url(../images/light-bulb_off.png);
+}
+
 #light-mode-lamp {
   position: absolute;
   top: 20px;
   right: 20px;
   width: 10%;
+  cursor: pointer;
   @media (width < 30em) {
     position: absolute;
     top: 2px;
