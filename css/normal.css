@@ -69,6 +69,22 @@ html {
   box-sizing: border-box;
 }
 
+body > a:first-of-type {
+  position: absolute;
+  padding: 1em;
+  background: var(--blauw);
+  color: var(--zwart);
+  border-radius: 0.3em;
+  margin: 1em;
+  transition: 0.2s;
+  top: -5em;
+}
+body > a:first-of-type:focus {
+  top: 0;
+  outline: 0.2em dashed var(--groen);
+  outline-offset: 0.2em;
+}
+
 img {
   max-width: 100%;
   aspect-ratio: 1/1;

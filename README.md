@@ -1,5 +1,16 @@
 # Learning log van Plamedie
 
+## Practicum toegankelijkheid
+
+- **toetsenbordnavigatie: skiplink**
+
+![skiplink](readme-images/)
+
+- **Stap2: De screenreader**
+
+- **Stap 3: contrast fixen**
+  ![contrast-webiste](readme-images/)
+
 ## Practicum Position + Dialogs
 
 ## Check-out 04.12.'26
@@ -14,6 +25,10 @@
   Ze vonden mijn website er goed uitzien tot nu toe, Ik moet alleen nog werken dat het goed responsive word. Ook goed mijn learning log bijhouden en de naviagatie op de detailpagina duidelijk naast elkaar en dat later in het project in een hamburger menu
 
 ## voortgang
+
+![knop_light-dark-mode](readme-images/light_dark_lightbulb.png.png)
+https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/index.html#L22-L29
+https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/css/normal.css#L298-L326
 
 ![proces_web](readme-images/proces_voortgang.png)
 https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L171-L178
