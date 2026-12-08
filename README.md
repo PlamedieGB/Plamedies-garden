@@ -4,12 +4,14 @@
 
 - **toetsenbordnavigatie: skiplink**
 
-![skiplink](readme-images/)
+https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3e3db998b9b70/index.html#L20
+https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3e3db998b9b70/css/normal.css#L72-L86
+![skiplink](readme-images/skiplink.png)
 
 - **Stap2: De screenreader**
 
 - **Stap 3: contrast fixen**
-  ![contrast-webiste](readme-images/)
+  ![contrast-webiste](readme-images/contrast_website.png)
 
 ## Practicum Position + Dialogs
 
@@ -26,7 +28,7 @@
 
 ## voortgang
 
-![knop_light-dark-mode](readme-images/light_dark_lightbulb.png.png)
+![knop_light-dark-mode](readme-images/light_dark_lightbulb.png)
 https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/index.html#L22-L29
 https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/css/normal.css#L298-L326
 
