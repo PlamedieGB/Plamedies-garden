@@ -46,7 +46,7 @@ Ik heb tijdens deze opdracht meer stilgestaan bij desinformatie en ai-propaganda
 - **Welke feedback heb je ontvangen tijdens het gesprek met je docenten?**
   Ze vonden mijn website er goed uitzien tot nu toe, Ik moet alleen nog werken dat het goed responsive word. Ook goed mijn learning log bijhouden en de naviagatie op de detailpagina duidelijk naast elkaar en dat later in het project in een hamburger menu
 
-## voortgang
+## voortgangggggg
 
 Ik heb geleerd hoe ik met CSS een light en dark mode kan maken met een checkbox, :has() en CSS-variabelen. Ik vond het lastig om een afbeelding te gebruiken i.p.v een radio button
 
