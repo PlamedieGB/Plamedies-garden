@@ -29,6 +29,8 @@ https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3
 
 ## Bi-weekly geek 2
 
+Ik heb tijdens deze opdracht meer stilgestaan bij desinformatie en ai-propaganda. Ik realiseerde me dat ai informatie kan presenteren die betrouwbaar lijkt, terwijl niet kan zien
+
 ![Bi-weekly_geek2](readme-images/bi-weekly_geek2.png)
 
 ## Practicum Position + Dialogs
@@ -46,14 +48,32 @@ https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3
 
 ## voortgang
 
+Ik heb geleerd hoe ik met CSS een light en dark mode kan maken met een checkbox, :has() en CSS-variabelen. Ik vond het lastig om een afbeelding te gebruiken i.p.v een radio button
+
+Ik heb een lampje als schakelaar toegevoegd. Als je dark mode aanzet, verandert de achtergrond en tekstkleur en wisselt het lampje van afbeelding.
+
+**Conclusie**
+
+Ik heb geleerd hoe ik met CSS mijn website interactiever kan maken en bezoekers zelf tussen light en dark mode kan laten kiezen.
 ![knop_light-dark-mode](readme-images/light_dark_lightbulb.png)
 https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/index.html#L22-L29
 https://github.com/PlamedieGB/Plamedies-garden/blob/f3cb90847ec880e4499e3de725aa44ba0b576821/css/normal.css#L298-L326
+
+Ik heb geleerd hoe ik mijn website responsive kan maken, zodat deze zich aanpast aan verschillende schermformaten. Met hulp van docenten en studentassistenten is dit uiteindelijk gelukt. We kwamen erachter dat mijn website niet helemaal webby is, omdat ik gebruikmaak van een max-height. Hierdoor wordt de hoogte van bepaalde onderdelen beperkt.
+
+Ik heb media queries gebruikt om mijn ontwerp aan te passen aan kleinere schermen. Op telefoonformaat verdwijnen de teksten in de polaroids met display: none, zodat de afbeeldingen meer ruimte krijgen. Ik wil nog kijken hoe ik mijn website meer webby kan maken en hoe ik de beperkingen van de max-height kan verbeteren.
+
+Ik heb geleerd hoe belangrijk responsive design is en hoe ik met media queries mijn website geschikt kan maken voor mobiel. Ik ben blij met het resultaat, maar zie nog ruimte om mijn ontwerp verder te verbeteren.
 
 ![proces_web](readme-images/proces_voortgang.png)
 https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L171-L178
 https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L249-L252
 
+Ik heb geleerd hoe ik mijn website verder kan uitbreiden met een aparte detailpagina voor Art Journal. Ik vond het lastig om de detailpagina te maken, omdat deze dezelfde Grid-indeling gebruikt als mijn homepage. Op basis van de feedback ben ik begonnen met het schetsen van een detailpagina. Ik heb nagedacht over de indeling met informatie, inspiratie en tips.
+
+Ik wil de detailpagina verder uitwerken en hulp vragen bij het aanpassen van de Grid-indeling, zodat deze anders wordt dan die van de homepage.
+
+Ik heb een eerste stap gezet in het uitbreiden van mijn website. Nu wil ik de schets verder uitwerken naar een werkende detailpagina.
 ![proces_2_scherm](readme-images/proces_2_scherm.png)
 https://github.com/PlamedieGB/Plamedies-garden/blob/2f342c47be5472ced200e32a706ed25a0213d09c/css/normal.css#L249-L252
 
