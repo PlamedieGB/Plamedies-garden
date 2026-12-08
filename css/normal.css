@@ -41,6 +41,7 @@ html {
   );
 
   --color-a: light-dark(black, oklch(0.8336 0.0559 23.87));
+  --color-a-visited: light-dark(black, white);
 
   --rood: oklch(0.3607 0.1256 27.58);
   --groen: oklch(0.7004 0.0975 115.36);
@@ -304,7 +305,7 @@ a:hover {
 }
 
 a:visited {
-  color: var(--blauw);
+  color: var(--color-a-visited);
 }
 
 /**************************
@@ -367,6 +368,10 @@ label {
   font-weight: 400;
   font-size: 1rem;
   color: var(--zwart);
+
+  @media (width < 30em) {
+    font-size: 1rem;
+  }
 }
 
 label:has(input[type="checkbox"]) {
@@ -385,6 +390,7 @@ textarea {
   font-family: "Avenir";
   font-weight: 400;
   font-style: normal;
+  font-size: 1rem;
 }
 
 fieldset {
@@ -450,7 +456,4 @@ button {
   display: inline-block;
   font-size: 16px;
   cursor: pointer;
-}
-
-section {
 }
