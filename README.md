@@ -13,6 +13,24 @@ https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3
 - **Stap 3: contrast fixen**
   ![contrast-webiste](readme-images/contrast_website.png)
 
+# Check-out 07.12.'26
+
+- **Waar staat WCAG en A11y voor?**
+
+- **Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?**
+
+- **Met welke beperking rekening houden vind je het meest lastig?**
+  **Vind je dat je beperkt wordt in wat je kunt ontwerpen?**
+  **Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?**
+
+## Toegankelijkheid testen
+
+![toegankelijk_teste](readme-images/toegankelijk_testen.png)
+
+## Bi-weekly geek 2
+
+![Bi-weekly_geek2](readme-images/bi-weekly_geek2.png)
+
 ## Practicum Position + Dialogs
 
 ## Check-out 04.12.'26
