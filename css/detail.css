@@ -1,10 +1,37 @@
+body {
+  /* responive maken */
+  min-height: 100dvh;
+  margin: 0;
+
+  display: grid;
+  gap: 1em;
+
+  @media (width > 30em) {
+    grid-template-columns: 12fr 1fr;
+    grid-template-rows: max-content 1fr max-content max-content;
+  }
+
+  @media (width > 50em) {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr max-content;
+  }
+}
+
 main {
   background-image: url(../images/my_journal_dp.png);
-  background-size: 90% 130%;
+  background-size: 90% 120%;
   background-repeat: no-repeat;
-  background-position: 20em -11rem;
+  background-position: 20em -9rem;
   height: 120%;
   grid-area: main;
+
+  @media (aspect-ratio < 1/1) {
+    background-image: url("../images/my_journal_bg_phone.png");
+    background-size: auto 65%;
+    background-position: 80% -7em;
+    background-repeat: no-repeat;
+    padding: 5rem 0;
+  }
 }
 
 button {
@@ -57,7 +84,7 @@ button:nth-of-type(3n) {
   display: grid;
   width: 60%;
   padding: 1em;
-  padding-top: 5em;
+  padding-top: 8em;
   gap: 2em;
   grid-template-columns: 1fr 1fr;
   grid-column: 2;
@@ -65,7 +92,7 @@ button:nth-of-type(3n) {
 }
 
 .information img {
-  width: 70%;
+  width: 90%;
   height: auto;
 }
 
