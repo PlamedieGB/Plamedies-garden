@@ -1,21 +1,19 @@
-body {
-  /* responive maken */
-  min-height: 100dvh;
-  margin: 0;
+/**************************
+* MARK: nav
+**************************/
 
-  display: grid;
-  gap: 1em;
-
-  @media (width > 30em) {
-    grid-template-columns: 12fr 1fr;
-    grid-template-rows: max-content 1fr max-content max-content;
-  }
-
-  @media (width > 50em) {
-    grid-template-columns: 1fr;
-    grid-template-rows: 1fr max-content;
+nav ul {
+  @media (width < 30em) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
   }
 }
+
+/**************************
+* MARK: Main
+**************************/
 
 main {
   background-image: url(../images/my_journal_dp.png);
@@ -26,69 +24,36 @@ main {
   grid-area: main;
 
   @media (aspect-ratio < 1/1) {
-    background-image: url("../images/my_journal_bg_phone.png");
-    background-size: auto 65%;
-    background-position: 80% -7em;
+    background-image: url("../images/my_journal_dp_phone.png");
+    background-size: auto 105%;
+    background-position: 19% -7em;
     background-repeat: no-repeat;
     padding: 5rem 0;
   }
 }
 
-button {
-  border-style: solid;
-  border-radius: 1.5em;
-  border-width: 0.25em;
-
-  height: auto;
-  color: var(--color-p-button);
-  padding: 1em 6em;
-
-  text-align: center;
-  font-weight: 800;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 1.25rem;
-  cursor: pointer;
-
-  @media (width < 30em) {
-    border-radius: 1em;
-  }
-}
-.buttons-dp {
-  display: grid;
-  position: absolute;
-  gap: 1em;
-  width: auto;
-  height: 100%;
-  align-content: center;
-  justify-content: start;
-  z-index: 3;
-}
-
-button:first-child {
-  border-color: var(--groen);
-  background-color: oklch(0.71 0.09 108.42 / 0.22);
-}
-
-button:nth-of-type(2n) {
-  border-color: var(--blauw);
-  background-color: oklch(0.87 0.03 178.19 / 0.22);
-}
-
-button:nth-of-type(3n) {
-  border-color: var(--roze);
-  background-color: oklch(0.83 0.06 23.87 / 0.22);
-}
-
 .information {
   display: grid;
-  width: 60%;
+  width: 90%;
   padding: 1em;
   padding-top: 8em;
-  gap: 2em;
+  gap: 1em;
   grid-template-columns: 1fr 1fr;
   grid-column: 2;
-  justify-self: end;
+  justify-self: center;
+
+  /*@media (width < 58em) {
+    grid-template-columns: 1fr 1fr;
+    justify-self: center;
+    width: 70%;
+    gap: 1em;
+  }*/
+
+  @media (width > 30em) {
+    width: 60%;
+    justify-self: end;
+    gap: 2em;
+  }
 }
 
 .information img {
@@ -107,4 +72,65 @@ section:nth-of-type(2) img {
 section:nth-of-type(3) {
   grid-column: 2;
   grid-row: 1/3;
+}
+
+/**************************
+* MARK: button
+**************************/
+button {
+  border-style: solid;
+  border-radius: 1.5em;
+  border-width: 0.25em;
+
+  height: auto;
+  color: var(--color-p-button);
+  padding: 1em 6em;
+
+  text-align: center;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1.25rem;
+  cursor: pointer;
+
+  @media (width < 58em) {
+    border-radius: 1em;
+    padding: 0.25em 1em;
+    font-size: 1rem;
+  }
+}
+
+.buttons-dp {
+  display: grid;
+  position: absolute;
+  gap: 1em;
+  width: auto;
+  height: 100%;
+  align-content: center;
+  justify-content: center;
+  padding: 2em;
+  z-index: 3;
+
+  @media (width < 58em) {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    height: auto;
+    justify-self: center;
+  }
+}
+
+button:first-child {
+  border-color: var(--groen);
+  background-color: oklch(0.71 0.09 108.42 / 0.22);
+}
+
+button:nth-of-type(2n) {
+  border-color: var(--blauw);
+  background-color: oklch(0.87 0.03 178.19 / 0.22);
+}
+
+button:nth-of-type(3n) {
+  border-color: var(--roze);
+  background-color: oklch(0.83 0.06 23.87 / 0.22);
 }

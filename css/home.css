@@ -1,0 +1,206 @@
+/**************************
+* MARK: Main
+**************************/
+main {
+  width: 95%;
+
+  margin: 0 auto;
+
+  background-image: url("../images/my_journal_bg1.png");
+  background-size: 110% 140%;
+  background-repeat: no-repeat;
+  background-position: center -13rem;
+  height: 110%;
+  justify-self: center;
+  grid-area: main;
+
+  /* @media (min-width: 660px) {
+  } */
+
+  @media (aspect-ratio < 1/1) {
+    background-image: url("../images/my_journal_bg_phone.png");
+    background-size: auto 125%;
+    background-position: 75% -7em;
+    background-repeat: no-repeat;
+    padding: 5rem 0;
+  }
+}
+
+.polaroids {
+  width: 70%;
+  gap: 4em 2em;
+  justify-self: center;
+  margin-top: 3rem;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (width < 30em) {
+    grid-template-columns: 12em 1fr;
+    width: 70%;
+    gap: 2em;
+    margin-top: 1rem;
+    margin-left: -9rem;
+  }
+}
+
+article {
+  width: 20vw;
+  max-width: 16em;
+  height: auto;
+  margin: auto;
+  padding: 0.5em;
+  background-color: var(--wit);
+  transition: transform 0.2s ease;
+
+  box-shadow: 10px 10px 5px hsla(0, 0%, 24%, 0.2);
+
+  @media (width < 30em) {
+    width: 30vw;
+  }
+  /*
+  @media (width < 40em) {
+    width: 85%;
+    max-width: 16em;
+  } */
+}
+article p {
+  font-family: "Avenir";
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--zwart);
+
+  @media (width <30em) {
+    display: none;
+  }
+}
+
+article:first-child {
+  transform: rotate(5deg);
+}
+
+article:nth-of-type(4n) {
+  transform: rotate(-15deg);
+  @media (width < 30em) {
+    transform: rotate(-10deg);
+  }
+}
+
+article:hover,
+article:first-child:hover,
+article:nth-of-type(4n):hover {
+  transform: scale(1.1);
+}
+
+/**************************
+* MARK: Formulier
+**************************/
+
+form {
+  display: grid;
+  max-width: 30em;
+  margin: auto;
+  gap: 1em;
+  padding: 8em 3em;
+
+  background-image: url("../images/form_1.png");
+  background-size: 110% 130%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+
+  font-family: "Avenir";
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--zwart);
+
+  @media (width < 30em) {
+    font-size: 1rem;
+  }
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--blauw);
+}
+
+input,
+textarea {
+  font-family: "Avenir";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 1em 1em 0;
+  font-family: "Andale Mono";
+  font-weight: bold;
+  color: var(--legend-h2);
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid oklch(0.8336 0.0559 23.87);
+  outline-offset: 0.1em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid var(--groen);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
+
+button[type="submit"] {
+  border-style: solid;
+  border-radius: 1em;
+  border-width: 0.25em;
+  height: auto;
+  color: var(--color-p-button);
+  padding: 1em 1em;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  cursor: pointer;
+
+  border-color: var(--groen);
+  background-color: oklch(0.71 0.09 108.42 / 0.22);
+}
