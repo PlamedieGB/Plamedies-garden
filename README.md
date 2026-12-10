@@ -1,5 +1,14 @@
 # Learning log van Plamedie
 
+## proces website - sprint 2
+
+![proces-responsive](readme-images/proces_responsive.png)
+https://github.com/PlamedieGB/Plamedies-garden/blob/17d195ed0922434a825b10eac6693690fcd2ce06/css/home.css#L20-L26
+https://github.com/PlamedieGB/Plamedies-garden/blob/17d195ed0922434a825b10eac6693690fcd2ce06/css/home.css#L73-L75
+![proces-detail-pagina](readme-images/proces_details-pagina.png)
+https://github.com/PlamedieGB/Plamedies-garden/blob/17d195ed0922434a825b10eac6693690fcd2ce06/css/detail.css#L123-L136
+https://github.com/PlamedieGB/Plamedies-garden/blob/17d195ed0922434a825b10eac6693690fcd2ce06/css/detail.css#L64-L75
+
 ## Practicum toegankelijkheid
 
 - **toetsenbordnavigatie: skiplink**
@@ -25,7 +34,8 @@ https://github.com/PlamedieGB/Plamedies-garden/blob/74082d2a05294b9ac6873f9a8bc3
 
 ## Toegankelijkheid testen
 
-![toegankelijk_teste](readme-images/toegankelijk_testen.png)
+![toegankelijk_testen](readme-images/toegankelijk_testen.png)
+![vragenlijst](readme-images/)
 
 ## Bi-weekly geek 2
 
@@ -161,6 +171,11 @@ Ik liep er vooral tegenaan om te beoordelen of een website eerlijk en duidelijk 
 Conclusie: Ik ben bewuster geworden van hoe websites met mijn gegevens omgaan. Ik heb geleerd dat bezoekers een duidelijke uitleg en een eerlijke keuze moeten krijgen voordat ze cookies accepteren.
 
 ![opdracht_data](readme-images/data_opdracht.png)
+
+## Voortgang + Retrospect - sprint 1
+
+![feedback_sprint-1](readme-images/feedback_voortgang-gesprek_sprint-1.png)
+![zelfevaluatie_sprint-1](readme-images/zelfevaluatie_sprint-1.png)
 
 ## proces website - sprint 1
 
