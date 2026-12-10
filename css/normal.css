@@ -40,6 +40,8 @@ html {
     oklch(0.9859 0.0145 102.45)
   );
 
+  --color-p-button: light-dark(black, white);
+
   --color-a: light-dark(black, oklch(0.8336 0.0559 23.87));
   --color-a-visited: light-dark(black, white);
 
@@ -63,6 +65,15 @@ html {
 /**************************
 * MARK: Algemene Styling
 **************************/
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
 
 *,
 *::after,
@@ -94,7 +105,7 @@ img {
 }
 
 body {
-  font-family: "Comic Relief", system-ui;
+  font-family: "Avenir";
   background-color: var(--background);
 
   /* responive maken */
@@ -218,12 +229,26 @@ h1 {
   font-size: 4rem;
   color: var(--color-h1);
   line-height: 1;
+
+  @media (width < 30em) {
+    font-size: 3rem;
+    padding-top: 1em;
+  }
 }
 
 h2 {
   font-family: "Andale Mono";
   text-align: left;
   font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--zwart);
+}
+
+h3 {
+  font-family: "Avenir";
+  text-align: left;
+  font-weight: 900;
   font-size: 1.2rem;
   line-height: 1;
   color: var(--zwart);
@@ -316,10 +341,6 @@ html:has(#darkmode:checked) {
   color-scheme: dark;
 }
 
-#darkmode {
-  opacity: 0;
-}
-
 #darkmode + img {
   content: url(../images/light-bulb_on.png);
 }
@@ -328,18 +349,36 @@ html:has(#darkmode:checked) {
   content: url(../images/light-bulb_off.png);
 }
 
-#light-mode-lamp {
+/* het light dark label  */
+label:has(#light-mode-lamp) {
   position: absolute;
-  top: 20px;
-  right: 20px;
-  width: 10%;
-  cursor: pointer;
-  @media (width < 30em) {
-    position: absolute;
-    top: 2px;
-    right: 5px;
-    width: 15%;
+  top: 2px;
+  right: 5px;
+  width: 15%;
+
+  @media (width > 30em) {
+    top: 20px;
+    right: 20px;
+    width: 10%;
   }
+
+  cursor: pointer;
+
+  /* background-color: olive; */
+}
+
+/* de light dark input */
+label:has(#light-mode-lamp) input {
+  outline: none; /* mag weg omdat img deat nu doet */
+}
+
+/* het light dark image  */
+#light-mode-lamp {
+  width: 100%;
+}
+
+label:has(#light-mode-lamp):has(input:focus) img {
+  filter: drop-shadow(0 0 0.5em rgb(234, 238, 106));
 }
 
 /**************************
@@ -435,25 +474,4 @@ textarea:valid:focus {
 
 fieldset:valid {
   background: var(--bg-valid);
-}
-
-/**************************
-* MARK: Art journal
-**************************/
-.information {
-  display: grid;
-  gap: 1em;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-button {
-  background-color: var(--groen);
-  border: none;
-  color: white;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  cursor: pointer;
 }

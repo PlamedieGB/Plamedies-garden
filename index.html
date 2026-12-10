@@ -8,6 +8,7 @@
 
     <title>Plamedie's Garden</title>
     <link rel="stylesheet" href="./css/normal.css" />
+    <link rel="stylesheet" href="./css/home.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page -->
     <script
@@ -19,10 +20,10 @@
   <body>
     <a href="#main">Direct naar de inhoud</a>
     <header>
-      <h1>Welcome to your journal</h1>
+      <h1 lang="en">Welcome to your journal</h1>
 
       <label>
-        <input type="checkbox" id="darkmode" />
+        <input type="checkbox" id="darkmode" class="visually-hidden" />
         <img
           id="light-mode-lamp"
           src="images/light-bulb_on.png"
@@ -99,7 +100,7 @@
         />
         <fieldset>
           <label>
-            Name
+            Naam
             <input type="text" name="name" required />
           </label>
 
@@ -109,7 +110,7 @@
           </label>
 
           <label>
-            Your message
+            Jouw bericht
             <textarea name="message" required></textarea>
           </label>
         </fieldset>
@@ -124,7 +125,7 @@
             maar wil voor welke prijs dan ook, voor altijd.
           </label>
           <label>
-            <input type="checkbox" checked />
+            <input type="checkbox" required />
 
             Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
           </label>

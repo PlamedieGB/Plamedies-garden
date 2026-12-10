@@ -8,6 +8,7 @@
 
     <title>Plamedie's Garden</title>
     <link rel="stylesheet" href="./css/normal.css" />
+    <link rel="stylesheet" href="./css/detail.css" />
 
     <!-- Voeg jouw eigen domein toe in data-page -->
     <script
@@ -18,10 +19,11 @@
   </head>
 
   <body>
+    <a href="#main">Direct naar de inhoud</a>
     <header>
       <h1>Art journal</h1>
       <label>
-        <input type="checkbox" id="darkmode" />
+        <input type="checkbox" id="darkmode" class="visually-hidden" />
         <img
           id="light-mode-lamp"
           src="images/light-bulb_on.png"
@@ -45,43 +47,51 @@
       </ul>
     </nav>
 
-    <main class="information">
-      <button type="button">information</button>
-      <button type="button">Inspiration</button>
-      <button type="button">tips</button>
+    <main id="main">
+      <div class="buttons-dp">
+        <button type="button">Informatie</button>
+        <button type="button">Inspiratie</button>
+        <button type="button">Tips</button>
+      </div>
 
-      <section>
-        <h2>What is art journaling?</h2>
-        <p>
-          Art journaling is a creative way to expres yourself on paper. You kan
-          combine writing, drawing, painting, photos, sticker and other material
-          tor create your own pages
-        </p>
-      </section>
+      <div class="information">
+        <section>
+          <h2>Wat is art journaling?</h2>
+          <p>
+            Art journaling is a creative way to expres yourself on paper. You
+            kan combine writing, drawing, painting, photos, sticker and other
+            material tor create your own pages
+          </p>
+        </section>
 
-      <section>
-        <h3>No rules, just creatifity</h3>
-        <p>
-          There are no rules you have to follow. You can use different colours,
-          experiment with materials and make every page look different. You can
-          write down your thoughts, write reviews of movies or books, collect
-          memories, make moodboards or simply create something that inspire you.
+        <section>
+          <h3>Geen regels, enkel creativiteit</h3>
+          <p>
+            There are no rules you have to follow. You can use different
+            colours, experiment with materials and make every page look
+            different. You can write down your thoughts, write reviews of movies
+            or books, collect memories, make moodboards or simply create
+            something that inspire you.
+          </p>
           <img src="images/journal_reviews.png" alt="journal reviews" />
-        </p>
-      </section>
+        </section>
 
-      <section>
-        <h3>Why i like it</h3>
-        <p>
-          the best thing about art journaling is that is it personal. Your
-          journal does nat have to look perfect. Its all about being creative,
-          trying new thins an making something that feels like you I enjoy it
-          because it allows me to be creative. I like to make moodboards,
-          monthly spreads with memories, collages from artist i like en more. I
-          use inspiration from music en printerest.
-        </p>
-        <img src="images/journal_frank-oceaan.jpg" alt="journal frank ocean" />
-      </section>
+        <section>
+          <h3>Waarom ik het leuk vind</h3>
+          <p>
+            the best thing about art journaling is that is it personal. Your
+            journal does nat have to look perfect. Its all about being creative,
+            trying new thins an making something that feels like you I enjoy it
+            because it allows me to be creative. I like to make moodboards,
+            monthly spreads with memories, collages from artist i like en more.
+            I use inspiration from music en printerest.
+          </p>
+          <img
+            src="images/journal_frank-oceaan.jpg"
+            alt="journal frank ocean"
+          />
+        </section>
+      </div>
     </main>
   </body>
 </html>

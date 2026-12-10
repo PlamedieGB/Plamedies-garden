@@ -1,0 +1,83 @@
+main {
+  background-image: url(../images/my_journal_dp.png);
+  background-size: 90% 130%;
+  background-repeat: no-repeat;
+  background-position: 20em -11rem;
+  height: 120%;
+  grid-area: main;
+}
+
+button {
+  border-style: solid;
+  border-radius: 1.5em;
+  border-width: 0.25em;
+
+  height: auto;
+  color: var(--color-p-button);
+  padding: 1em 6em;
+
+  text-align: center;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1.25rem;
+  cursor: pointer;
+
+  @media (width < 30em) {
+    border-radius: 1em;
+  }
+}
+.buttons-dp {
+  display: grid;
+  position: absolute;
+  gap: 1em;
+  width: auto;
+  height: 100%;
+  align-content: center;
+  justify-content: start;
+  z-index: 3;
+}
+
+button:first-child {
+  border-color: var(--groen);
+  background-color: oklch(0.71 0.09 108.42 / 0.22);
+}
+
+button:nth-of-type(2n) {
+  border-color: var(--blauw);
+  background-color: oklch(0.87 0.03 178.19 / 0.22);
+}
+
+button:nth-of-type(3n) {
+  border-color: var(--roze);
+  background-color: oklch(0.83 0.06 23.87 / 0.22);
+}
+
+.information {
+  display: grid;
+  width: 60%;
+  padding: 1em;
+  padding-top: 5em;
+  gap: 2em;
+  grid-template-columns: 1fr 1fr;
+  grid-column: 2;
+  justify-self: end;
+}
+
+.information img {
+  width: 70%;
+  height: auto;
+}
+
+section:first-child {
+  grid-column: 1;
+}
+
+section:nth-of-type(2) img {
+  grid-column: 1;
+  rotate: 10deg;
+}
+section:nth-of-type(3) {
+  grid-column: 2;
+  grid-row: 1/3;
+}
