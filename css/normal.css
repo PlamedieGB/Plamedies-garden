@@ -281,3 +281,116 @@ label:has(#light-mode-lamp) input {
 label:has(#light-mode-lamp):has(input:focus) img {
   filter: drop-shadow(0 0 0.5em rgb(234, 238, 106));
 }
+
+/**************************
+* MARK: Formulier
+**************************/
+
+form {
+  display: grid;
+  max-width: 30em;
+  margin: auto;
+  gap: 1em;
+  padding: 8em 3em;
+
+  background-image: url("../images/form_1.png");
+  background-size: 110% 130%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+
+  font-family: "Avenir";
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--zwart);
+
+  @media (width < 30em) {
+    font-size: 1rem;
+  }
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--blauw);
+}
+
+input,
+textarea {
+  font-family: "Avenir";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  margin-block-end: 1em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 1em 1em 0;
+  font-family: "Andale Mono";
+  font-weight: bold;
+  color: var(--legend-h2);
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid oklch(0.8336 0.0559 23.87);
+  outline-offset: 0.1em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid var(--groen);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
+
+button[type="submit"] {
+  border-style: solid;
+  border-radius: 1em;
+  border-width: 0.25em;
+  height: auto;
+  color: var(--color-p-button);
+  padding: 1em 1em;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1rem;
+  cursor: pointer;
+
+  border-color: var(--groen);
+  background-color: oklch(0.71 0.09 108.42 / 0.22);
+}
