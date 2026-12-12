@@ -34,13 +34,16 @@ main {
 
 .information {
   display: grid;
-  width: 90%;
+  width: 60%;
+
   padding: 1em;
   padding-top: 8em;
   gap: 1em;
   grid-template-columns: 1fr 1fr;
   grid-column: 2;
   justify-self: center;
+  position: relative;
+  left: 17em;
 
   /*@media (width < 58em) {
     grid-template-columns: 1fr 1fr;
@@ -49,10 +52,12 @@ main {
     gap: 1em;
   }*/
 
-  @media (width > 30em) {
-    width: 60%;
-    justify-self: end;
+  @media (width < 57em) {
+    width: 90%;
     gap: 2em;
+    position: relative;
+    top: -5em;
+    left: 1em;
   }
 }
 
@@ -117,6 +122,8 @@ button {
     width: auto;
     height: auto;
     justify-self: center;
+    position: relative;
+    top: -4em;
   }
 }
 

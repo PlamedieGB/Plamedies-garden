@@ -40,7 +40,7 @@ html {
     oklch(0.9859 0.0145 102.45)
   );
 
-  --color-p-button: light-dark(black, white);
+  --color-p-button: light-dark(black, black);
 
   --color-a: light-dark(black, oklch(0.8336 0.0559 23.87));
   --color-a-visited: light-dark(black, white);
