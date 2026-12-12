@@ -64,6 +64,10 @@ main {
 .information img {
   width: 90%;
   height: auto;
+
+  @media (width < 30em) {
+    width: 100%;
+  }
 }
 
 section:first-child {
@@ -82,7 +86,7 @@ section:nth-of-type(3) {
 /**************************
 * MARK: button
 **************************/
-button {
+main li {
   border-style: solid;
   border-radius: 1.5em;
   border-width: 0.25em;
@@ -92,7 +96,6 @@ button {
   padding: 1em 6em;
 
   text-align: center;
-  font-weight: 800;
   text-decoration: none;
   display: inline-block;
   font-size: 1.25rem;
@@ -105,7 +108,7 @@ button {
   }
 }
 
-.buttons-dp {
+main ul {
   display: grid;
   position: absolute;
   gap: 1em;
@@ -127,27 +130,34 @@ button {
   }
 }
 
-button:first-child {
+main a:link {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--color-a);
+}
+
+main li:first-child {
   border-color: var(--groen);
   background-color: oklch(0.71 0.09 108.42 / 0.22);
 }
 
-button:nth-of-type(2n) {
+main li:nth-of-type(2n) {
   border-color: var(--blauw);
   background-color: oklch(0.87 0.03 178.19 / 0.22);
 }
 
-button:nth-of-type(3n) {
+main li:nth-of-type(3n) {
   border-color: var(--roze);
   background-color: oklch(0.83 0.06 23.87 / 0.22);
 }
 
-button:focus {
+main li:focus {
   outline: 0.2em solid oklch(0.8336 0.0559 23.87);
   outline-offset: 0.1em;
 }
 
-button:hover {
+main li:hover {
   outline: 0.2em solid var(--groen);
   outline-offset: 0.2em;
 }
