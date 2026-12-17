@@ -6,4 +6,125 @@
 /* MARK: items */
 body {
   font-family: "Seraphs";
+  margin: 2em;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+}
+
+h1 {
+  font-size: clamp(2rem, 1rem + 3.3333vw, 3rem);
+  justify-self: center;
+  font-variation-settings:
+    "wght" 100,
+    "SRFS" 60;
+  transition: 1s;
+
+  &:hover {
+    font-variation-settings:
+      "wght" 200,
+      "SRFS" 60;
+  }
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 150;
+}
+
+h2 strong {
+  font-size: 1.8rem;
+  font-variation-settings:
+    "wght" 200,
+    "SRFS" 60;
+  opacity: 100%;
+}
+
+section:nth-of-type(1) strong {
+  opacity: 100%;
+}
+
+section:nth-of-type(2) strong {
+  opacity: 80%;
+
+  transition: 1s;
+
+  &:hover {
+    opacity: 5%;
+  }
+}
+section:nth-of-type(3) strong {
+  opacity: 60%;
+
+  transition: 1s;
+
+  &:hover {
+    opacity: 100%;
+  }
+}
+section:nth-of-type(4) strong {
+  opacity: 40%;
+
+  transition: 1s;
+
+  &:hover {
+    opacity: 100%;
+  }
+}
+section:nth-of-type(5) strong {
+  opacity: 20%;
+
+  transition: 1s;
+
+  &:hover {
+    opacity: 100%;
+  }
+}
+section:nth-of-type(6) strong {
+  opacity: 10%;
+
+  transition: 1s;
+
+  &:hover {
+    opacity: 100%;
+  }
+}
+
+p {
+  font-size: 1.3rem;
+}
+
+main section:nth-of-type(even) {
+  text-align: right;
+}
+
+main section:nth-of-type(7) {
+  text-align: center;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 200;
+    opacity: 70%;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    font-weight: 200;
+    opacity: 40%;
+  }
+
+  h4 {
+    font-size: 1rem;
+    font-weight: 200;
+    opacity: 20%;
+  }
+
+  h5 {
+    font-size: 0.8rem;
+    font-weight: 200;
+    opacity: 10%;
+  }
 }
